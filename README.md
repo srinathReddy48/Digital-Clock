@@ -1,0 +1,1 @@
+Digital Clock Using Java Swing is a mini GUI-based application that displays the current time, day, and date in real time. It uses Java Swing for the user interface and updates the display every second using a timer loop. This project helps beginners understand GUI components, date and time formatting, and real-time updates in Java.
